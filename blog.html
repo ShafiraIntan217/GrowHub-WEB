@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrowHub</title>
+    <link rel="stylesheet" href="blog.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h2 class="logo"><img src="IMAGES/LOGO_GROWHUB-removebg-preview.png" alt="GrowHub Logo" class="logo-img"> GrowHub</h2>
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">Tentang</a></li>
+                <li><a href="blog.html" class="nav-links active">Blog</a></li>
+                <li><a href="">Kontak</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="php/login.php" class="btn-primary">Masuk</a>
+                <a href="php/daftar_mahasiswa_1.php" class="btn-outline">Daftar</a>
+            </div>
+        </nav>
+    </header>
+
+<section class="blog">
+
+    <h2 class="blog-title">Whats's On GrowHub!!</h2>
+    <p class="blog-subtitle">
+Cerita terbaru, update terkini, dan insight menarik seputar GrowHub.
+</p>
+    <div class="filter-section">
+
+        <div class="filter-group">
+            <h4>Articles by Category</h4>
+            <div class="filter-list">
+                <span class="filter-item active" data-filter="Semua">Semua</span>
+                <span class="filter-item" data-filter="Mahasiswa">Mahasiswa</span>
+                <span class="filter-item" data-filter="UMKM">UMKM</span>
+                <span class="filter-item" data-filter="Kolaborasi">Kolaborasi</span>
+            </div>
+        </div>
+
+        <div class="filter-group">
+            <h4>Articles by Tag</h4>
+            <div class="filter-list">
+                <span class="filter-item">#Digital</span>
+                <span class="filter-item">#Content</span>
+                <span class="filter-item">#Website</span>
+                <span class="filter-item">#Bisnis</span>
+            </div>
+        </div>
+
+    </div>
+    <div class="blog-grid">
+
+        <div class="blog-card" data-category="Mahasiswa">
+          <img src="IMAGES/blog-1.jpg" alt="Tips Mahasiswa">
+            <div class="blog-content">
+                <h3>Tips Mahasiswa Membangun Portofolio dari Proyek Nyata</h3>
+                <a href="artikel-1.html" class="read-more">Read More ></a>
+            </div>
+        </div>
+
+        <div class="blog-card"data-category="UMKM">
+            <img src="IMAGES/blog-2.jpg" alt="UMKM Digital">
+            <div class="blog-content">
+                <h3>Kenapa UMKM Perlu Website di Era Digital</h3>
+                <a href="" class="read-more">Read More <span>></span></a>
+            </div>
+        </div>
+
+        <div class="blog-card"data-category="Mahasiswa">
+           <img src="IMAGES/blog-3.jpg" alt="Kolaborasi Mahasiswa">
+            <div class="blog-content">
+                <h3>Cara Kolaborasi Mahasiswa & UMKM yang Saling Menguntungkan</h3>
+                <a href="" class="read-more">Read More <span>></span></a>
+            </div>
+        </div>
+
+    </div>
+</section>
+<script src="script.js"></script>
+<script src="navbar.js"></script>
+</body>
+</html>

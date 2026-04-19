@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrowHub - Buat Proyek Baru</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>body { font-family: 'Inter', sans-serif; }</style>
+</head>
+<body class="bg-gray-50 flex h-screen overflow-hidden text-gray-800">
+
+    <aside class="w-64 bg-[#0d47a1] text-white flex flex-col justify-between shrink-0">
+        <div class="p-6">
+            <div class="flex items-center space-x-3 mb-10">
+                <div class="bg-white rounded flex items-center justify-center w-8 h-8 overflow-hidden">
+                </div>
+                <span class="text-xl font-bold">GrowHub</span>
+            </div>
+            <nav class="space-y-2">
+                <div class="p-3 bg-blue-800/50 rounded-lg mb-6">
+                    <p class="text-[10px] text-blue-200 uppercase tracking-wider">UMKM</p>
+                    <p class="font-semibold text-sm">absh</p>
+                </div>
+                <a href="#" class="flex items-center space-x-3 text-blue-100 hover:bg-blue-800 p-2 rounded-lg transition text-sm">
+                    <i class="fas fa-th-large w-5"></i> <span>Dashboard</span>
+                </a>
+                <a href="project.php" class="flex items-center space-x-3 bg-white/10 text-white p-2 rounded-lg text-sm transition">
+                    <i class="fas fa-plus-circle w-5"></i> <span>Buat Proyek</span>
+                </a>
+            </nav>
+        </div>
+    </aside>
+
+    <main class="flex-1 flex flex-col overflow-hidden">
+        <header class="h-16 bg-white border-b flex items-center justify-end px-8 shrink-0">
+            <div class="flex items-center space-x-3">
+                <div class="text-right">
+                    <p class="text-xs font-bold text-[#0d47a1]">Ahmad Fauzi</p>
+                    <p class="text-[10px] text-gray-400 uppercase">UMKM</p>
+                </div>
+                <div class="bg-[#0d47a1] text-white w-9 h-9 flex items-center justify-center rounded-full font-bold text-sm">A</div>
+            </div>
+        </header>
+
+        <div class="flex-1 overflow-y-auto bg-gray-50">
+            <div class="max-w-3xl mx-auto py-12 px-6">
+                <div class="text-center mb-10">
+                    <h1 class="text-3xl font-bold text-gray-900">Buat Proyek Baru</h1>
+                    <p class="text-gray-500 mt-2">Publikasikan kebutuhan digital Anda dan temukan freelancer terbaik.</p>
+                </div>
+
+                <form action="" method="POST" enctype="multipart/form-data" class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 space-y-6">
+                    
+                    <div class="bg-blue-50 p-4 rounded-xl border border-blue-100">
+                        <label class="block text-sm font-bold text-blue-900 mb-2">ID UMKM (Sesuai Database)</label>
+                        <input type="number" name="umkm_id" placeholder="Masukkan ID UMKM Anda (Cth: 1)" required 
+                               class="w-full border border-blue-200 p-3 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Judul Proyek</label>
+                            <input type="text" name="judul_proyek" placeholder="Contoh: Desain Logo" required class="w-full border border-gray-200 p-3 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Kategori</label>
+                            <select name="kategori" class="w-full border border-gray-200 p-3 rounded-xl bg-white outline-none">
+                                <option value="">Pilih kategori</option>
+                                <option value="Desain Logo">Desain Logo</option>
+                                <option value="Website">Website</option>
+                                <option value="Mobile App">Mobile App</option>
+                                <option value="Mobile App">Lainnya</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold mb-2">Deskripsi</label>
+                        <textarea name="deskripsi" rows="4" placeholder="Jelaskan kebutuhan proyek Anda..." class="w-full border border-gray-200 p-3 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none"></textarea>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Budget (Rp)</label>
+                            <input type="number" name="budget" placeholder="500000" class="w-full border border-gray-200 p-3 rounded-xl outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Deadline</label>
+                            <input type="date" name="deadline" class="w-full border border-gray-200 p-3 rounded-xl outline-none">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold mb-2">Alamat Proyek</label>
+                        <input type="text" name="alamat" placeholder="Contoh: Surabaya" class="w-full border border-gray-200 p-3 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold mb-2">Persyaratan (Kebutuhan)</label>
+                        <textarea name="persyaratan" rows="3" placeholder="Contoh: Menguasai Adobe Illustrator..." class="w-full border border-gray-200 p-3 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none"></textarea>
+                    </div>
+
+                    <div id="upload-box" class="group border-2 border-dashed border-gray-200 rounded-2xl p-10 flex flex-col items-center justify-center text-gray-400 hover:bg-blue-50 hover:border-blue-300 transition cursor-pointer">
+                        <i class="fas fa-upload text-2xl mb-3"></i>
+                        <p id="file-label" class="text-sm font-medium">Upload file referensi (opsional)</p>
+                        <p class="text-[10px] uppercase mt-1">PNG, JPG, PDF - MAX 10MB</p>
+                        <input type="file" name="file_referensi" id="file_input" class="hidden">
+                    </div>
+
+                    <button type="submit" class="w-full bg-[#0d47a1] text-white py-4 rounded-xl font-bold hover:bg-blue-900 shadow-lg active:scale-[0.98] transition-all">
+                        Publikasikan Proyek
+                    </button>
+                </form>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

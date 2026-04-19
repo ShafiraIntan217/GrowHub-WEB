@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrowHub - Daftarkan UMKM Anda</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        /* Beberapa CSS khusus untuk penyesuaian area seret-dan-lepas file */
+        .upload-area:hover .upload-icon { color: #2563eb; }
+        .upload-area:hover .upload-text { color: #1e3a8a; }
+    </style>
+</head>
+<body class="bg-blue-50 text-slate-800 antialiased h-screen overflow-hidden">
+
+    <div class="flex flex-row h-full">
+
+        <aside class="w-64 bg-blue-700 text-white flex flex-col p-6 space-y-8 flex-shrink-0">
+            <div class="space-y-4">
+                <div class="flex items-center space-x-3">
+                    <div class="bg-white p-2.5 rounded-xl shadow">
+                        <i class="fa-solid fa-seedling text-blue-700 text-xl"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold tracking-wider">GrowHub</h2>
+                </div>
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 rounded-full border-2 border-white/20 overflow-hidden">
+                        <img src="https://api.dicebear.com/7.x/adventurer/svg?seed=Ahmad" alt="Ahmad" class="w-full h-full object-cover">
+                    </div>
+                    <div>
+                        <div class="font-medium">Ahmad Fauzi</div>
+                        <div class="text-sm text-blue-100 flex items-center space-x-1">
+                            <i class="fa-regular fa-user text-xs"></i>
+                            <span>Freelancer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <nav class="flex-1 space-y-2">
+                <a href="#" class="flex items-center space-x-3 px-4 py-3 text-lg font-medium bg-white/10 text-white rounded-xl shadow">
+                    <i class="fa-solid fa-border-all text-xl w-6"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="flex items-center space-x-3 px-4 py-3 text-lg text-blue-100 hover:text-white hover:bg-white/5 rounded-xl transition">
+                    <i class="fa-solid fa-magnifying-glass text-xl w-6"></i>
+                    <span>Jelajahi Proyek</span>
+                </a>
+                <a href="#" class="flex items-center space-x-3 px-4 py-3 text-lg text-blue-100 hover:text-white hover:bg-white/5 rounded-xl transition">
+                    <i class="fa-regular fa-user text-xl w-6"></i>
+                    <span>Profil</span>
+                </a>
+            </nav>
+
+            <a href="#" class="flex items-center space-x-3 px-4 py-3 text-lg text-blue-100 hover:text-white hover:bg-white/5 rounded-xl transition">
+                <i class="fa-solid fa-arrow-right-from-bracket text-xl w-6"></i>
+                <span>Keluar</span>
+            </a>
+        </aside>
+
+        <main class="flex-1 bg-white p-12 overflow-y-auto">
+            <div class="max-w-4xl mx-auto space-y-12">
+
+                <div class="text-center space-y-3">
+                    <div class="inline-block bg-blue-100 p-5 rounded-3xl shadow-lg border border-white/40">
+                        <i class="fa-solid fa-shop text-blue-700 text-3xl"></i>
+                    </div>
+                    <h1 class="text-4xl font-extrabold tracking-tighter text-blue-900">Daftarkan UMKM Anda</h1>
+                    <p class="text-lg text-slate-600">Lengkapi data berikut untuk mendaftarkan bisnis Anda dan mulai membuat proyek untuk freelancer.</p>
+                </div>
+
+                <div class="bg-white p-10 rounded-3xl shadow-lg border border-slate-100 space-y-8">
+
+                    <form action="admin_umkm.php" method="POST" class="space-y-6">
+
+                        <div class="space-y-1.5">
+                            <label for="nama_umkm" class="font-medium text-blue-950">Nama Bisnis / UMKM</label>
+                            <input type="text" id="nama_umkm" name="nama_umkm" placeholder="Contoh: Toko Roti Makmur" class="w-full rounded-xl border border-slate-300 px-5 py-3.5 text-lg placeholder:text-slate-400 focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition shadow-inner">
+                        </div>
+
+                        <div class="space-y-1.5">
+                            <label for="kategori" class="font-medium text-blue-950">Kategori UMKM</label>
+                            <div class="relative">
+                                <select id="kategori" name="kategori" class="w-full rounded-xl border border-slate-300 px-5 py-3.5 text-lg text-slate-600 appearance-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition shadow-inner">
+                                    <option value="" disabled selected>Pilih kategori UMKM</option>
+                                    <option value="kuliner">Kuliner</option>
+                                    <option value="fashion">Fashion</option>
+                                    <option value="jasa">Jasa</option>
+                                </select>
+                                <i class="fa-solid fa-chevron-down absolute right-5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
+                            </div>
+                        </div>
+
+                        <div class="space-y-1.5">
+                            <label for="alamat" class="font-medium text-blue-950">Alamat UMKM</label>
+                            <input type="text" id="alamat" name="alamat" placeholder="Contoh: Jl. Raya Darmo No. 45, Surabaya" class="w-full rounded-xl border border-slate-300 px-5 py-3.5 text-lg placeholder:text-slate-400 focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition shadow-inner">
+                        </div>
+
+                        <div class="space-y-1.5">
+                            <label for="deskripsi" class="font-medium text-blue-950">Deskripsi Bisnis</label>
+                            <textarea id="deskripsi" name="deskripsi" rows="5" placeholder="Ceritakan tentang bisnis UMKM Anda..." class="w-full rounded-xl border border-slate-300 px-5 py-3.5 text-lg placeholder:text-slate-400 focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition shadow-inner resize-none"></textarea>
+                        </div>
+
+                        <div class="space-y-2">
+                            <label class="font-medium text-blue-950">Bukti Pendukung UMKM</label>
+                            <p class="text-sm text-slate-500">Upload dokumen yang menunjukkan bahwa Anda memiliki bisnis UMKM (SIUP, foto produk, dll)</p>
+                            <div class="upload-area border-2 border-dashed border-slate-300 rounded-3xl p-10 text-center space-y-4 hover:border-blue-300 transition cursor-pointer">
+                                <i class="fa-solid fa-cloud-arrow-up upload-icon text-slate-400 text-4xl transition"></i>
+                                <div class="upload-text text-xl font-medium text-slate-600 transition">Klik untuk upload file</div>
+                                <div class="text-sm text-slate-500">PNG, JPG, PDF - Max 10MB</div>
+                                <input type="file" name="bukti" hidden> </div>
+                        </div>
+
+                        <button type="submit" class="w-full bg-blue-700 text-white font-bold py-4 rounded-2xl shadow-lg shadow-blue-500/20 hover:bg-blue-800 transition text-lg active:scale-[0.98]">
+                            Daftarkan UMKM
+                        </button>
+                    </form>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex items-center space-x-4 border-blue-100 bg-blue-50/50">
+                    <div class="inline-flex bg-blue-100 p-3 rounded-xl">
+                        <i class="fa-solid fa-shield-check text-blue-700 text-xl"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-blue-950">Verifikasi UMKM</h4>
+                        <p class="text-slate-600">Data yang Anda kirimkan akan diverifikasi oleh tim GrowHub. Proses verifikasi biasanya memakan waktu 1-2 hari kerja.</p>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+
+        <aside class="w-64 bg-blue-50/50 p-6 flex flex-col space-y-6 border-l border-slate-100">
+            <div class="flex items-center justify-end space-x-3 text-slate-400">
+                <i class="fa-regular fa-bell text-xl hover:text-slate-600 cursor-pointer transition"></i>
+                <div class="w-10 h-10 rounded-full bg-blue-100 border border-slate-200 overflow-hidden shadow-inner flex items-center justify-center font-bold text-blue-700">A</div>
+            </div>
+
+            <hr class="border-slate-100">
+
+            <div class="space-y-3">
+                <div class="w-16 h-16 rounded-full border-2 border-white overflow-hidden shadow">
+                    <img src="https://api.dicebear.com/7.x/adventurer/svg?seed=Ahmad" alt="Ahmad" class="w-full h-full object-cover">
+                </div>
+                <div>
+                    <div class="font-bold text-blue-950">Ahmad Fauzi</div>
+                    <div class="text-sm text-slate-600 flex items-center space-x-1">
+                        <i class="fa-regular fa-user text-xs"></i>
+                        <span>Freelancer</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex-1 text-slate-400 text-sm">
+                Lengkapi data be
+            </div>
+        </aside>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrowHub - Buat Proyek Baru</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 flex h-screen overflow-hidden">
+
+    <aside class="w-64 bg-[#0d47a1] text-white flex flex-col justify-between shrink-0">
+        <div class="p-6">
+            <div class="flex items-center space-x-3 mb-10">
+                <div class="bg-white rounded flex items-center justify-center w-8 h-8 overflow-hidden">
+                    <img src="IMAGES/LOGO_GROWHUB-removebg-preview.png" alt="Logo" class="h-5 w-auto object-contain">
+                </div>
+                <span class="text-xl font-bold">GrowHub</span>
+            </div>
+
+            <nav class="space-y-2">
+                <div class="p-3 bg-blue-800/50 rounded-lg mb-6">
+                    <p class="text-[10px] text-blue-200 uppercase tracking-wider">UMKM</p>
+                    <p class="font-semibold text-sm">absh</p>
+                </div>
+                
+                <a href="#" class="flex items-center space-x-3 text-blue-100 hover:bg-blue-800 p-2 rounded-lg transition text-sm">
+                    <i class="fas fa-th-large w-5"></i> <span>Dashboard</span>
+                </a>
+                <a href="#" class="flex items-center space-x-3 text-blue-100 hover:bg-blue-800 p-2 rounded-lg transition text-sm">
+                    <i class="fas fa-search w-5"></i> <span>Jelajahi Proyek</span>
+                </a>
+              <a href="#" class="flex items-center space-x-3 bg-white/10 text-white p-2 rounded-lg text-sm hover:bg-white/20 transition">
+             <i class="fas fa-plus-circle w-5 text-white"></i> 
+             <span>Buat Proyek</span>
+            </a>
+                <a href="#" class="flex items-center space-x-3 text-blue-100 hover:bg-blue-800 p-2 rounded-lg transition text-sm">
+                    <i class="fas fa-user w-5"></i> <span>Profil</span>
+                </a>
+            </nav>
+        </div>
+
+        <div class="p-6 border-t border-blue-800">
+            <a href="#" class="flex items-center space-x-3 text-blue-200 hover:text-white transition text-sm">
+                <i class="fas fa-sign-out-alt"></i> <span>Keluar</span>
+            </a>
+        </div>
+    </aside>
+
+    <main class="flex-1 flex flex-col overflow-hidden">
+        <header class="h-16 bg-white border-b flex items-center justify-end px-8 space-x-6 shrink-0">
+            <i class="far fa-bell text-gray-400 cursor-pointer text-lg hover:text-blue-600 transition"></i>
+            <div class="flex items-center space-x-3">
+                <div class="text-right">
+                    <p class="text-xs font-bold text-[#0d47a1]">Ahmad Fauzi</p>
+                    <p class="text-[10px] text-gray-400 uppercase">UMKM</p>
+                </div>
+                <div class="bg-[#0d47a1] text-white w-9 h-9 flex items-center justify-center rounded-full font-bold text-sm">
+                    A
+                </div>
+            </div>
+        </header>
+
+        <div class="flex-1 overflow-y-auto bg-gray-50">
+            <div class="max-w-3xl mx-auto py-12 px-6">
+                <div class="text-center mb-10">
+                    <h1 class="text-3xl font-bold text-[#000000]">Buat Proyek Baru</h1>
+                    <p class="text-gray-500 mt-2">Publikasikan kebutuhan digital Anda dan temukan freelancer terbaik.</p>
+                </div>
+
+                <form id="projectForm" class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 space-y-6">
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Judul Proyek</label>
+                        <input type="text" placeholder="Contoh: Desain Logo untuk Toko Online" class="w-full border border-gray-200 p-3 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Kategori</label>
+                        <select class="w-full border border-gray-200 p-3 rounded-xl bg-white outline-none focus:ring-2 focus:ring-blue-500 transition">
+                            <option>Pilih kategori</option>
+                            <option>Desain Logo</option>
+                            <option>Konten Media Sosial</option>
+                             <option>Desain Kemasan</option>
+                              <option>Video</option>
+                             <option>Website</option>
+                              <option>Lainnya</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Deskripsi</label>
+                        <textarea rows="4" placeholder="Jelaskan kebutuhan proyek Anda secara detail..." class="w-full border border-gray-200 p-3 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none transition"></textarea>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Budget (Rp)</label>
+                            <input type="number" placeholder="500000" class="w-full border border-gray-200 p-3 rounded-xl outline-none focus:ring-2 focus:ring-blue-500 transition">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Deadline</label>
+                            <input type="date" class="w-full border border-gray-200 p-3 rounded-xl outline-none focus:ring-2 focus:ring-blue-500 transition text-gray-500">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Lokasi</label>
+                        <input type="text" placeholder="Contoh: Surabaya" class="w-full border border-gray-200 p-3 rounded-xl outline-none focus:ring-2 focus:ring-blue-500 transition">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Persyaratan (satu per baris)</label>
+                        <textarea rows="3" placeholder="Menguasai Adobe Illustrator&#10;Pengalaman minimal 1 tahun" class="w-full border border-gray-200 p-3 rounded-xl outline-none focus:ring-2 focus:ring-blue-500 transition"></textarea>
+                    </div>
+
+                    <div class="group border-2 border-dashed border-gray-200 rounded-2xl p-10 flex flex-col items-center justify-center text-gray-400 hover:bg-blue-50 hover:border-blue-300 transition cursor-pointer">
+                        <i class="fas fa-upload text-2xl mb-3 group-hover:scale-110 transition-transform"></i>
+                        <p class="text-sm font-medium">Upload file referensi (opsional)</p>
+                        <p class="text-[10px] uppercase mt-1">PNG, JPG, PDF - MAX 10MB</p>
+                        <input type="file" class="hidden" id="fileInput">
+                    </div>
+
+                    <button type="submit" class="w-full bg-[#0d47a1] text-white py-4 rounded-xl font-bold hover:bg-blue-900 shadow-lg shadow-blue-900/20 active:scale-[0.98] transition-all">
+                        Publikasikan Proyek
+                    </button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Logika sederhana untuk file upload
+        document.querySelector('.border-dashed').addEventListener('click', () => {
+            document.getElementById('fileInput').click();
+        });
+    </script>
+</body>
+</html>
